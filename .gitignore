@@ -1,0 +1,8 @@
+# Technitium DHCP Reserved Lease Sync
+
+# Don't commit real tokens or the virtual environment
+.env
+venv/
+__pycache__/
+.DS_Store
+
